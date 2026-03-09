@@ -1,0 +1,23 @@
+{
+    "name": "brute-force-attack-simulator",
+    "version": "1.0.0",
+    "description": "Educational brute force password cracking simulator",
+    "main": "src/index.js",
+    "scripts": {
+        "start": "node src/index.js",
+        "demo": "node src/demo.js",
+        "test": "node src/test.js"
+    },
+    "keywords": [
+        "brute-force",
+        "password",
+        "cracking",
+        "educational"
+    ],
+    "author": "",
+    "license": "MIT",
+    "dependencies": {
+        "chalk": "^4.1.2",
+        "progress": "^2.0.3"
+    }
+}
